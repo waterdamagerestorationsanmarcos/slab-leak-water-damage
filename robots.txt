@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waterdamagerestorationsanmarcos.github.io/slab-leak-water-damage/sitemap.xml
